@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Petal &amp; Fern</title>
+<meta name="description" content="Get in touch with Petal & Fern for orders, weddings and events.">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg navbar-petal sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="home.html">Petal <span>&amp;</span> Fern</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-center">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact-us.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ IMAGE BANNER ============ -->
+<section class="section-sm">
+  <div class="container">
+    <div class="banner-frame" style="background-image:url('images/w1.jfif');">
+      <div class="banner-text">
+        <div class="eyebrow mb-2" style="color:#E9C7CB;">Get in touch</div>
+        <h2>We'd love to help with your next arrangement.</h2>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INFO CARDS ============ -->
+<section class="section-sm pt-0">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-md-6">
+        <div class="contact-info-card">
+          <span class="eyebrow"><i class="bi bi-geo-alt me-1"></i>Visit the Shop</span>
+          <h5 class="mb-2">14 Blossom Lane, Riverside District</h5>
+          <p class="mb-0">Open Tuesday to Sunday, 9am – 6pm. Closed Mondays for market runs.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="contact-info-card">
+          <span class="eyebrow"><i class="bi bi-telephone me-1"></i>Call or Email</span>
+          <h5 class="mb-2"><a href="tel:+10000000000" class="text-reset">(00) 000-0000</a></h5>
+          <p class="mb-0"><a href="mailto:hello@petalandfern.example" class="text-reset">hello@petalandfern.example</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT FORM ============ -->
+<section class="section pt-0">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="text-center mb-5">
+          <div class="eyebrow mb-2">Send a Message</div>
+          <h2>Tell us about your order or occasion</h2>
+        </div>
+        <form novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="name" class="form-label-petal">Full Name</label>
+              <input type="text" class="form-control form-control-petal" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label-petal">Email</label>
+              <input type="email" class="form-control form-control-petal" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="col-md-6">
+              <label for="phone" class="form-label-petal">Phone (optional)</label>
+              <input type="tel" class="form-control form-control-petal" id="phone" name="phone" placeholder="(00) 000-0000">
+            </div>
+            <div class="col-md-6">
+              <label for="occasion" class="form-label-petal">Occasion</label>
+              <select class="form-control form-control-petal" id="occasion" name="occasion">
+                <option selected>Everyday bouquet</option>
+                <option>Wedding</option>
+                <option>Event or corporate</option>
+                <option>Subscription</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label for="message" class="form-label-petal">Message</label>
+              <textarea class="form-control form-control-petal" id="message" name="message" rows="5" placeholder="Tell us about your date, colours, budget or anything else that helps." required></textarea>
+            </div>
+            <div class="col-12 text-center mt-2">
+              <button type="submit" class="btn btn-petal">Send Message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sprig-divider my-2">
+  <svg viewBox="0 0 220 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M10 20 H210" />
+    <ellipse class="leaf" cx="60" cy="20" rx="10" ry="5" transform="rotate(-25 60 20)"/>
+    <ellipse class="leaf" cx="95" cy="20" rx="10" ry="5" transform="rotate(25 95 20)"/>
+    <ellipse class="leaf" cx="130" cy="20" rx="10" ry="5" transform="rotate(-25 130 20)"/>
+    <ellipse class="leaf" cx="165" cy="20" rx="10" ry="5" transform="rotate(25 165 20)"/>
+    <ellipse cx="110" cy="20" rx="4" ry="4" fill="var(--rose)" stroke="none"/>
+  </svg>
+</div>
+
+<!-- ============ MAP ============ -->
+<section class="section pt-3">
+  <div class="container">
+    <div class="text-center mb-4">
+      <div class="eyebrow mb-2">Find Us</div>
+      <h2>Riverside District, in person</h2>
+    </div>
+    <div class="map-frame">
+      <iframe
+        src="https://www.google.com/maps?q=Riverside%20District&output=embed"
+        title="Google map showing the Petal & Fern shop location in the Riverside District"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer-petal">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <h5 class="mb-3">Petal &amp; Fern</h5>
+        <p class="mb-3">A small-batch flower shop sourcing seasonal blooms from local growers, arranged by hand for everyday moments and big occasions alike.</p>
+        <div>
+          <a href="#" class="social-dot" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-dot" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-dot" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <div class="footer-caption mb-3">Explore</div>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="home.html">Home</a></li>
+          <li class="mb-2"><a href="about-us.html">About Us</a></li>
+          <li class="mb-2"><a href="gallery.html">Gallery</a></li>
+          <li class="mb-2"><a href="contact-us.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-4">
+        <div class="footer-caption mb-3">Visit</div>
+        <p class="mb-1">14 Blossom Lane<br>Riverside District</p>
+        <p class="mb-0">Tue–Sun, 9am – 6pm</p>
+      </div>
+      <div class="col-lg-3 col-md-4">
+        <div class="footer-caption mb-3">Contact</div>
+        <p class="mb-1"><a href="tel:+10000000000">(00) 000-0000</a></p>
+        <p class="mb-0"><a href="mailto:hello@petalandfern.example">hello@petalandfern.example</a></p>
+      </div>
+    </div>
+    <hr class="footer-divider my-4">
+    <div class="d-flex flex-column flex-md-row justify-content-between footer-caption">
+      <span>&copy; 2026 Petal &amp; Fern. All rights reserved.</span>
+      <span>Design concept for demonstration purposes.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
